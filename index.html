@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080414">
+<title>Nabeel Dar | Personal Universe</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080414;color:#fff;overflow-x:hidden}
+#stars{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 18% 25%,#421078 0,transparent 35%),radial-gradient(circle at 82% 75%,#25105c 0,transparent 38%),#080414}
+.star{position:fixed;background:#fff;border-radius:50%;pointer-events:none;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{from{opacity:.15;transform:scale(.6)}to{opacity:1;transform:scale(1.4)}}
+.container{width:min(1100px,92%);margin:auto;padding:30px 0}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:38px;gap:18px}
+.logo{font-size:23px;font-weight:800;color:#d7a2ff;letter-spacing:1px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a,.socials a{color:#fff;text-decoration:none}
+nav a:hover{color:#d7a2ff}
+.hero{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:38px;padding:clamp(22px,4vw,42px);border:1px solid #6938a5;border-radius:26px;background:rgba(38,15,68,.62);box-shadow:0 0 38px #7028a855}
+.profile{text-align:center}
+.profile img{width:min(100%,300px);height:370px;object-fit:cover;object-position:center 25%;border-radius:24px;border:3px solid #d6a1ff;box-shadow:0 0 35px #a53aff;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.eyebrow{color:#d5b7ff;font-size:14px;letter-spacing:3px;margin-bottom:17px}
+h1{font-size:clamp(35px,5vw,55px);margin-bottom:15px;line-height:1.1}
+h1 span{color:#c77cff}
+.description{color:#d2c5df;line-height:1.8;margin:20px 0 25px}
+.btn{display:inline-block;padding:13px 22px;border-radius:30px;background:linear-gradient(90deg,#792bd3,#c14dff);color:#fff;text-decoration:none;margin:5px 7px 5px 0;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 20px #a53aff}
+#clock{text-align:center;color:#d6a1ff;margin:22px 0}
+.section{margin-top:58px}
+.section h2{text-align:center;font-size:30px;margin-bottom:25px;color:#d7a2ff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:26px 22px;text-align:center;border-radius:18px;background:#1b1030;border:1px solid #63358d;transition:.3s}
+.card:hover{transform:translateY(-7px);box-shadow:0 0 25px #9b39ff77}
+.card h3{color:#d7a2ff;margin-bottom:12px}
+.card p{color:#c8bbd8;line-height:1.65}
+.socials{text-align:center;margin:25px 0}
+.socials a{display:inline-block;padding:12px 21px;margin:6px;border:1px solid #a35bea;border-radius:25px;transition:.2s}
+.socials a:hover{background:#762bc0}
+footer{text-align:center;padding:30px 10px;color:#a99bb9}
+@media(max-width:720px){header{flex-direction:column}.hero{grid-template-columns:1fr;text-align:center}.profile img{height:330px;width:min(80%,280px)}.cards{grid-template-columns:1fr}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<div class="container">
+<header>
+  <div class="logo">✦ NABEEL DAR</div>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="profile"><img src="profile.jpg" alt="Nabeel Dar"></div>
+  <div>
+    <p class="eyebrow">✦ WELCOME TO MY UNIVERSE ✦</p>
+    <h1>I'm <span>Nabeel Dar</span></h1>
+    <p class="description">Dreamer · Developer · Gamer<br><br>Welcome to my personal digital world. I enjoy technology, creativity, programming and gaming. This is my little corner of the internet.</p>
+    <a class="btn" href="#about">Explore My World</a>
+    <a class="btn" href="https://www.instagram.com/1_nabeel_1/" target="_blank" rel="noopener">Follow on Instagram</a>
+  </div>
+</section>
+
+<div id="clock"></div>
+
+<section class="section" id="about">
+  <h2>About Me</h2>
+  <div class="cards">
+    <article class="card"><h3>🚀 My Dreams</h3><p>Building amazing things, learning every day and achieving big goals.</p></article>
+    <article class="card"><h3>💻 Technology</h3><p>Exploring programming, artificial intelligence and modern technology.</p></article>
+    <article class="card"><h3>🎮 Gaming</h3><p>Gaming, creativity and sharing entertaining moments.</p></article>
+  </div>
+</section>
+
+<section class="section" id="interests">
+  <h2>My Interests</h2>
+  <div class="cards">
+    <article class="card"><h3>Python</h3><p>Programming and AI projects.</p></article>
+    <article class="card"><h3>Web Development</h3><p>Creative websites, design and animations.</p></article>
+    <article class="card"><h3>PUBG</h3><p>Gaming and content creation.</p></article>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>Find Me Online</h2>
+  <div class="socials">
+    <a href="https://www.instagram.com/1_nabeel_1/" target="_blank" rel="noopener">Instagram @1_nabeel_1</a>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Nabeel Dar · Made with ♥</footer>
+</div>
+<script>
+for(let i=0;i<100;i++){
+  const star=document.createElement('div');
+  star.className='star';
+  const size=Math.random()*3+1;
+  star.style.width=size+'px';
+  star.style.height=size+'px';
+  star.style.left=Math.random()*100+'vw';
+  star.style.top=Math.random()*100+'vh';
+  star.style.animationDelay=Math.random()*3+'s';
+  document.body.appendChild(star);
+}
+function updateClock(){
+  document.getElementById('clock').textContent=new Date().toLocaleString();
+}
+updateClock();
+setInterval(updateClock,1000);
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
